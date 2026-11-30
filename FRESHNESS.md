@@ -6,7 +6,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Magadan Oblast: Official Internet Portal of Legal Information (region49) · `russia/magadan/acts`
 
-- The official source last read and every act held here checked against it: **2026-11-29 05:40 UTC**.
+- The official source last read and every act held here checked against it: **2026-11-30 05:39 UTC**.
 - Acts held here: 1 308; current at the source: 1 308; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
