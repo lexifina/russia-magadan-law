@@ -1,6 +1,6 @@
 # Magadan Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 37 versions, from 2026-01-15 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region49>
+Законы 2026 · 38 versions, from 2026-01-15 (latest in force: 2026-12-01) · <http://publication.pravo.gov.ru/documents/block/region49>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -88,3 +88,4 @@
 | Закон № 3141-ОЗ | [3141-oz.md](3141-oz.md) | 1 | 2026-11-27 |
 | Закон № 3142-ОЗ | [3142-oz.md](3142-oz.md) | 1 | 2026-11-30 |
 | Закон № 3143-ОЗ | [3143-oz.md](3143-oz.md) | 1 | 2026-11-30 |
+| Закон № 3144-ОЗ | [3144-oz.md](3144-oz.md) | 1 | 2026-12-01 |
