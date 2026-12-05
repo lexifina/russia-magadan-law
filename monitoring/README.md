@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Magadan Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-04 05:40 UTC, Magadan Oblast: Official Internet Portal of Legal Information (region49): 10 addresses read; 1 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-05 05:56 UTC, Magadan Oblast: Official Internet Portal of Legal Information (region49): 10 addresses read; 2 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Magadan Oblast: Official Internet Portal of Legal Information (region49)](http://publication.pravo.gov.ru/documents/block/region49) | `zakony-<year>/` | daily | 2026-12-04 05:40 UTC | changes found | watched |
+| [Magadan Oblast: Official Internet Portal of Legal Information (region49)](http://publication.pravo.gov.ru/documents/block/region49) | `zakony-<year>/` | daily | 2026-12-05 05:56 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-05 05:55](checks/2026-12.md#ru-pravo-magadan-20261205t055537z) | pravo-magadan | 10 | 2 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-magadan-law/compare/3ccbdf9b240d...ad3d4fb12a86) |
 | [2026-12-04 05:39](checks/2026-12.md#ru-pravo-magadan-20261204t053934z) | pravo-magadan | 10 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-magadan-law/compare/73a16a603a5c...12aaad1387c4) |
 | [2026-12-03 05:39](checks/2026-12.md#ru-pravo-magadan-20261203t053920z) | pravo-magadan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-02 05:42](checks/2026-12.md#ru-pravo-magadan-20261202t054207z) | pravo-magadan | 10 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-magadan-law/compare/12dda6afb156...b2748e9c6653) |
