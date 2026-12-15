@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-14T15:10:29Z",
+ "generated": "2026-12-15T15:09:25Z",
  "latest": {
   "pravo-magadan|russia/magadan/acts": {
-   "attempt": 9,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-magadan-20261214T150552Z",
+   "check_id": "ru-pravo-magadan-20261215T150511Z",
    "commits": null,
    "corpus": "russia/magadan/acts",
    "error": "RuntimeError: russia-magadan-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-14T15:05:54Z",
+   "finished": "2026-12-15T15:05:12Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-magadan",
-   "started": "2026-12-14T15:05:52Z",
+   "started": "2026-12-15T15:05:11Z",
    "unexplained": 0,
    "verify": null
   }
